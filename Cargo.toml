@@ -1,0 +1,18 @@
+[package]
+name = "ara2071"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2071 Brain Computer Interface Explainer - local, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2071"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2071"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
