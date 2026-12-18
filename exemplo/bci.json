@@ -1,0 +1,7 @@
+{
+  "modality": "ecog",
+  "channels": 64,
+  "sampling_hz": 1000,
+  "latency_ms": 40,
+  "lang": "en"
+}
